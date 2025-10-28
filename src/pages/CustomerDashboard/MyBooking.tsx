@@ -10,7 +10,7 @@ import deleteIcon from '../../img/trash.svg';
 import view from '../../img/view.svg';
 import receipt from '../../img/receipt.svg';
 import profile from '../../img/profile-pic.jpg';
-
+// import useAuth from '../utils/useAuth.js'
 interface Booking {
   id: string;
   status: 'upcoming' | 'completed' | 'cancelled';
@@ -22,6 +22,7 @@ interface Booking {
 }
 
 const MyBooking: React.FC = () => {
+  useAuth();
   const tabClasses: Record<'all'|'upcoming'|'completed'|'cancelled', string> = {
   all: 'btn-outline-primary',
   upcoming: 'btn-outline-success',
