@@ -9,6 +9,9 @@
 @import './_home';
 @import './_faq';
 @import './service';
+@import './uploadfile';
+@import './addon';
+@import './pricing';
 
 html, body, #root { height: 100%; }
 ul{
@@ -140,6 +143,20 @@ body {
      background: url('../img/regi-banner.jpg') no-repeat center center;
      background-size: cover;
 }
+.pricing-banner{
+     background: url('../img/pricing-banner.jpg') no-repeat center center;
+    background-size: cover;
+    &::before{
+        background: rgba(21, 43, 82, 0.65);
+    }
+}
+.addon-banner{
+    background: url('../img/addon-services.jpg') no-repeat center center;
+    background-size: cover;
+    &::before{
+        background: rgba(21, 43, 82, 0.65);
+    }
+}
 .booking-banner{
       background: url('../img/book-banner.jpg') no-repeat center center;
       background-size: cover;
@@ -217,4 +234,32 @@ body {
 
 .section-padding{
   padding: 41px 0;
+}
+
+.custom-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 24px;
+  color: #999;
+  margin-bottom: 51px;
+
+  .breadcrumb-item {
+    color: #9b9b9b;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: $secondary;
+      cursor: pointer;
+    }
+
+    &.active {
+      color: $primary;
+    }
+  }
+
+  .breadcrumb-separator {
+    color: #999;
+    font-weight: 500;
+  }
 }

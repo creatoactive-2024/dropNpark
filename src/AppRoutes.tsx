@@ -4,12 +4,15 @@ import { Routes, Route } from 'react-router-dom';
 import Home from '@/pages/Website/Home';
 import Location from '@/pages/Website/Location';
 import Services from '@/pages/Website/Services';
+import AddonServices from '@/pages/Website/AddonServices';
 import ContactUs from '@/pages/Website/ContactUs';
 import Help from '@/pages/Website/Help';
 import FAQ from '@/pages/Website/FAQ';
 import ViewRates from '@/pages/Website/ViewRates';
 import SignIn from '@/pages/Website/SignIn';
 import Registration from '@/pages/Website/Registration';
+import Pricing from './pages/Website/Pricing';
+import PaymentSuccessful from './pages/Website/PaymentSuccessful';
 
 import MyBooking from '@/pages/CustomerDashboard/MyBooking';
 import MyProfile from '@/pages/CustomerDashboard/MyProfile';
@@ -17,6 +20,7 @@ import MyProfile from '@/pages/CustomerDashboard/MyProfile';
 
 
 import DriverDashboard from '@/pages/DriverDashboard/DriverDashboard';
+import DriverRegistration from '@/pages/DriverDashboard/DriverRegistration';
 
 import AdminLayout from '@/pages/AdminPanel/AdminLayout';
 import AdminDashboard from '@/pages/AdminPanel/pages/Dashboard';
@@ -34,18 +38,23 @@ const AppRoutes: React.FC = () => (
     <Route path='/' element={<Home />} />
     <Route path='/location' element={<Location />} />
     <Route path='/services' element={<Services />} />
+    <Route path='/addonservices' element={<AddonServices />} />
     <Route path='/contact' element={<ContactUs />} />
     <Route path='/help' element={<Help />} />
     <Route path='/faq' element={<FAQ />} />
     <Route path='/rates' element={<ViewRates />} />
     <Route path='/signin' element={<SignIn />} />
     <Route path='/registration' element={<Registration />} />
+    <Route path='/pricing' element={<Pricing/>} />
+    <Route path='/paymentsuccessful' element={<PaymentSuccessful/>} />
 
+    
     <Route path='/mybooking' element={<MyBooking />} />
     <Route path='/myprofile' element={<MyProfile />} />
 
 
     <Route path='/dashboard' element={<DriverDashboard />} />
+    <Route path='/driverregistration' element={<DriverRegistration />} />
 
 
     <Route path="/admin" element={<AdminLayout />}>
